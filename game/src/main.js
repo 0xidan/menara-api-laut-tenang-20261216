@@ -284,7 +284,7 @@ function draw(now) {
       overlayCard('SEMUA LEVEL TUNTAS! 🏆', [
         `Total skor akhir: ${state.score}`,
         `Bintang terkumpul: ${stars} dari 9`,
-        'Mata elang! Tiga tempat, 24 rahasia, semua ketemu.',
+        'Mata elang! 24 rahasia, semua ketemu.',
       ], [{ text: 'MAIN LAGI', action: () => { sfx.click(); startLevel(0, false); } }]);
     } else if (state.screen === 'timeup') {
       overlayCard('WAKTU HABIS ⏰', [

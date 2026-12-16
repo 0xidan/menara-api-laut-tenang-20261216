@@ -94,11 +94,13 @@ export function drawOasis(c, alt) {
   // Camel resting by the palms (diff: blanket colour).
   ell(c, 414, 452, 92, 11, 'rgba(150,90,50,0.35)');
   c.fillStyle = '#c98d54';
-  ell(c, 410, 396, 72, 40, '#c98d54'); // body
+  ell(c, 410, 396, 72, 40, '#bd8449'); // body
+  c.strokeStyle = 'rgba(122,84,38,0.65)'; c.lineWidth = 3;
+  c.beginPath(); c.ellipse(410, 396, 72, 40, 0, 0, Math.PI * 2); c.stroke();
   circ(c, 382, 362, 30, '#d49c60'); // hump
   c.strokeStyle = '#c98d54'; c.lineWidth = 24; c.lineCap = 'round';
   c.beginPath(); c.moveTo(466, 384); c.quadraticCurveTo(500, 352, 502, 312); c.stroke(); // neck
-  ell(c, 512, 304, 24, 15, '#d49c60', -0.25); // head
+  ell(c, 514, 302, 27, 17, '#c98d54', -0.25); // head
   circ(c, 494, 290, 8, '#c98d54'); // ear
   circ(c, 508, 300, 3.4, '#3a2a1a');
   ell(c, 530, 312, 10, 7, '#e0aa6e');

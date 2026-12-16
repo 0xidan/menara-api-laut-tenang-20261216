@@ -19,7 +19,7 @@ export const LEVELS = [
       { x: 452, y: 216, r: 32, what: 'Jendela menara padam' },
       { x: 330, y: 400, r: 40, what: 'Garis layar perahu berubah' },
       { x: 236, y: 140, r: 34, what: 'Seekor burung hilang' },
-      { x: 486, y: 462, r: 36, what: 'Pelampung berganti warna' },
+      { x: 238, y: 490, r: 36, what: 'Pelampung berganti warna' },
       { x: 114, y: 288, r: 42, what: 'Atap rumah nelayan berubah' },
     ],
   },

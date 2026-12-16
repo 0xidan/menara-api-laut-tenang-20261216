@@ -72,11 +72,11 @@ export function drawMenara(c, alt) {
   line(c, 290, 446, 336, 470, '#e8e0cc', 2);
 
   // Buoy (diff: colour) with a little bell light.
-  ell(c, 486, 486, 30, 6, 'rgba(20,40,70,0.35)');
-  poly(c, [[466, 484], [506, 484], [496, 452], [476, 452]], alt ? '#2e8b8b' : '#d94f3d');
-  c.fillStyle = '#fdf6e3'; c.fillRect(471, 464, 30, 8);
-  circ(c, 486, 446, 7, '#ffca6a');
-  line(c, 486, 452, 486, 444, '#5a3d28', 3);
+  ell(c, 238, 510, 30, 6, 'rgba(20,40,70,0.35)');
+  poly(c, [[218, 508], [258, 508], [248, 476], [228, 476]], alt ? '#2e8b8b' : '#d94f3d');
+  c.fillStyle = '#fdf6e3'; c.fillRect(223, 488, 30, 8);
+  circ(c, 238, 470, 7, '#ffca6a');
+  line(c, 238, 476, 238, 468, '#5a3d28', 3);
 
   // Rocky island + lighthouse.
   poly(c, [[368, 520], [392, 442], [436, 418], [512, 424], [556, 462], [576, 520]], '#5d5a6e');

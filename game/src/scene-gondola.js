@@ -70,7 +70,7 @@ export function drawGondola(c, alt) {
   line(c, 63, 390, 63, 420, '#5a3d28', 2);
   c.fillStyle = '#5a3d28'; rr(c, 94, 398, 26, 50, 8); c.fill();
   circ(c, 114, 424, 3, '#ffca6a');
-  label(c, 'PONDOK SALJU', 84, 464, 13, '#5a7a9e');
+  label(c, 'PONDOK SALJU', 104, 464, 13, '#5a7a9e');
 
   // Cable line + support tower, then the two gondolas (diffs: colours).
   line(c, 18, 84, 582, 238, '#33415e', 3.5);
